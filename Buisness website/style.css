@@ -1,0 +1,87 @@
+
+header {
+    background-color: black;
+}
+header a {
+color: gray;
+text-decoration: none;
+}
+a:hover {
+  color: white;
+  text-decoration: underline;
+  transition: color 0.5s ease,text 1s ease;
+    cursor: url("images/Alternate\ Select;\ Link\ Select.cur"), auto;
+  }
+body {
+  background-image: url('images/Dante\ backround\ image.webp');
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+  cursor: url("images/Normal\ Select.cur"), auto;
+
+}
+.links {
+display: flex;
+justify-content: center;
+justify-content: space-evenly;
+font-family: "AudioWide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: small;
+}
+.title {
+  font-family: "AudioWide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+ul {
+  color:lightgray;
+}
+p {
+  color: white;
+
+}
+ol {
+  color:lightgrey
+}
+ol a {
+  background-color: black;
+}
+.Product {
+  background-color: rgba(0, 0, 0, 0.7); ;color: white;
+ font-family: "Tektur", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-size:small;
+  font-variation-settings: "wdth" 100;
+ table-layout: auto;
+}
+.content {
+  background-color: rgba(0, 0, 0, 0.7); ;
+ font-family: "Tektur", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-size:small;
+  font-variation-settings: "wdth" 100;
+}
+table,td {
+   border: 1px solid white;
+  border-collapse: collapse;
+}
+a {
+  color:lightgray;
+  text-decoration: none;
+}
+img {
+  border-color:azure;
+  border-width: 4px;
+  border-style: solid;
+  border-radius: 60px;
+}
